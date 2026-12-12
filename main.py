@@ -19,7 +19,7 @@ y = df["Productivity"]
 model = RandomForestRegressor(random_state=42)
 model.fit(X, y)
 
-print("\n========== Productivity DNA Analyzer ==========\n")
+print("\n========== Productivity  Analyzer ==========\n")
 
 # User inputs
 study = float(input("Study Hours per Day: "))
@@ -39,7 +39,7 @@ result = model.predict([[
 
 score = result[0]
 
-# DNA Profile Classification
+#  Profile Classification
 if score >= 85:
     profile = "Elite Performer"
 elif score >= 70:
@@ -64,7 +64,7 @@ killer = max(factors, key=factors.get)
 print("\n========== Analysis Report ==========\n")
 
 print(f"Predicted Productivity Score: {score:.2f}%")
-print(f"DNA Profile: {profile}")
+print(f" Profile: {profile}")
 print(f"Biggest Productivity Killer: {killer}")
 
 print("\nSuggestions:")
